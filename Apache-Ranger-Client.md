@@ -15,20 +15,20 @@ This project is a Java library for communicating with Apache Ranger API. Please 
 <dependency>
   <groupId>com.sumannewton</groupId>
   <artifactId>apache-ranger-client</artifactId>
-  <version>1.0</version>
+  <version>1.1</version>
 </dependency>
 ```
 - Leiningen
 ```
-[com.sumannewton/apache-ranger-client "1.0"]
+[com.sumannewton/apache-ranger-client "1.1"]
 ```
 - Clojure CLI/deps.edn
 ```
-com.sumannewton/apache-ranger-client {:mvn/version "1.0"}
+com.sumannewton/apache-ranger-client {:mvn/version "1.1"}
 ```
 - Gradle
 ```
-compile 'com.sumannewton:apache-ranger-client:1.0'
+compile 'com.sumannewton:apache-ranger-client:1.1'
 ```
 Please look at [releases](https://github.com/sumannewton/apache-ranger-client/releases) page for more versions.
 
